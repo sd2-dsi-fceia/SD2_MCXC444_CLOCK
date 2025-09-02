@@ -1,0 +1,12 @@
+C:\Users\Daniel\Downloads\workspace_mcxc444\frdmmcxc444_power_mode_switch2\CMSIS/core_cm0plus.h:848:22:__NVIC_ClearPendingIRQ	16	static
+C:\Users\Daniel\Downloads\workspace_mcxc444\frdmmcxc444_power_mode_switch2\drivers/fsl_clock.h:469:20:CLOCK_SetLpuart0Clock	16	static
+C:\Users\Daniel\Downloads\workspace_mcxc444\frdmmcxc444_power_mode_switch2\drivers/fsl_port.h:463:20:PORT_SetPinMux	24	static
+C:\Users\Daniel\Downloads\workspace_mcxc444\frdmmcxc444_power_mode_switch2\drivers/fsl_smc.h:256:20:SMC_SetPowerModeProtection	16	static
+C:\Users\Daniel\Downloads\workspace_mcxc444\frdmmcxc444_power_mode_switch2\drivers/fsl_smc.h:275:33:SMC_GetPowerModeState	16	static
+C:\Users\Daniel\Downloads\workspace_mcxc444\frdmmcxc444_power_mode_switch2\drivers/fsl_rcm.h:250:24:RCM_GetPreviousResetSources	24	static
+C:\Users\Daniel\Downloads\workspace_mcxc444\frdmmcxc444_power_mode_switch2\drivers/fsl_pmc.h:385:20:PMC_ClearPeriphIOIsolationFlag	16	static
+../board/hardware_init.c:24:13:APP_InitDefaultDebugConsole	16	static
+../board/hardware_init.c:32:13:APP_InitVlprDebugConsole	16	static
+../board/hardware_init.c:40:6:BOARD_InitHardware	8	static
+../board/hardware_init.c:57:6:APP_PowerPreSwitchHook	16	static
+../board/hardware_init.c:76:6:APP_PowerPostSwitchHook	32	static
