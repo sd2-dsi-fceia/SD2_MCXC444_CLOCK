@@ -31,7 +31,7 @@ $(wildcard ../makefile.init) \
 $(wildcard ../makefile.targets) \
 
 
-BUILD_ARTIFACT_NAME := frdmmcxc444_power_mode_switch2
+BUILD_ARTIFACT_NAME := SD2_MCXC444_CLOCK
 BUILD_ARTIFACT_EXTENSION := axf
 BUILD_ARTIFACT_PREFIX :=
 BUILD_ARTIFACT := $(BUILD_ARTIFACT_PREFIX)$(BUILD_ARTIFACT_NAME)$(if $(BUILD_ARTIFACT_EXTENSION),.$(BUILD_ARTIFACT_EXTENSION),)
@@ -43,24 +43,24 @@ all:
 	+@$(MAKE) --no-print-directory main-build && $(MAKE) --no-print-directory post-build
 
 # Main-build Target
-main-build: frdmmcxc444_power_mode_switch2.axf
+main-build: SD2_MCXC444_CLOCK.axf
 
 # Tool invocations
-frdmmcxc444_power_mode_switch2.axf: $(OBJS) $(USER_OBJS) makefile $(OPTIONAL_TOOL_DEPS)
+SD2_MCXC444_CLOCK.axf: $(OBJS) $(USER_OBJS) makefile $(OPTIONAL_TOOL_DEPS)
 	@echo 'Building target: $@'
 	@echo 'Invoking: MCU Linker'
-	arm-none-eabi-gcc -nostdlib -Xlinker -no-warn-rwx-segments -Xlinker -Map="frdmmcxc444_power_mode_switch2.map" -Xlinker --gc-sections -Xlinker -print-memory-usage -Xlinker --sort-section=alignment -Xlinker --cref -mcpu=cortex-m0plus -mthumb -T frdmmcxc444_power_mode_switch2_Debug.ld -o "frdmmcxc444_power_mode_switch2.axf" $(OBJS) $(USER_OBJS) $(LIBS)
+	arm-none-eabi-gcc -nostdlib -Xlinker -no-warn-rwx-segments -Xlinker -Map="SD2_MCXC444_CLOCK.map" -Xlinker --gc-sections -Xlinker -print-memory-usage -Xlinker --sort-section=alignment -Xlinker --cref -mcpu=cortex-m0plus -mthumb -T "SD2_MCXC444_CLOCK_Debug.ld" -o "SD2_MCXC444_CLOCK.axf" $(OBJS) $(USER_OBJS) $(LIBS)
 	@echo 'Finished building target: $@'
 	@echo ' '
 
 # Other Targets
 clean:
-	-$(RM) frdmmcxc444_power_mode_switch2.axf
+	-$(RM) SD2_MCXC444_CLOCK.axf
 	-@echo ' '
 
 post-build:
 	-@echo 'Performing post-build steps'
-	-arm-none-eabi-size "frdmmcxc444_power_mode_switch2.axf"; # arm-none-eabi-objcopy -v -O binary "frdmmcxc444_power_mode_switch2.axf" "frdmmcxc444_power_mode_switch2.bin" ; # checksum -p MCXC444 -d "frdmmcxc444_power_mode_switch2.bin";
+	-arm-none-eabi-size "SD2_MCXC444_CLOCK.axf"; # arm-none-eabi-objcopy -v -O binary "SD2_MCXC444_CLOCK.axf" "SD2_MCXC444_CLOCK.bin" ; # checksum -p MCXC444 -d "SD2_MCXC444_CLOCK.bin";
 	-@echo ' '
 
 .PHONY: all clean dependents main-build post-build

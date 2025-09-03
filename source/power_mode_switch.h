@@ -43,5 +43,6 @@ void APP_SetClockVlpr(void);
 void APP_ShowPowerMode(smc_power_state_t powerMode);
 bool APP_CheckPowerMode(smc_power_state_t curPowerState, app_power_mode_t targetPowerMode);
 void APP_PowerModeSwitch(smc_power_state_t curPowerState, app_power_mode_t targetPowerMode);
+void APP_PowerPostSwitchHook(smc_power_state_t originPowerState, app_power_mode_t targetMode);
 
 #endif /* _POWER_MODE_SWITCH_H_ */

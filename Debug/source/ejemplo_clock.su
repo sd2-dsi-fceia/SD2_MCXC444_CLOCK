@@ -1,6 +1,6 @@
-C:\Users\Daniel\Downloads\workspace_mcxc444\frdmmcxc444_power_mode_switch2\CMSIS/core_cm0plus.h:866:22:__NVIC_SetPriority	24	static
-C:\Users\Daniel\Downloads\workspace_mcxc444\frdmmcxc444_power_mode_switch2\CMSIS/core_cm0plus.h:1074:26:SysTick_Config	16	static
-C:\Users\Daniel\Downloads\workspace_mcxc444\frdmmcxc444_power_mode_switch2\drivers/fsl_smc.h:256:20:SMC_SetPowerModeProtection	16	static
-C:\Users\Daniel\Downloads\workspace_mcxc444\frdmmcxc444_power_mode_switch2\drivers/fsl_smc.h:275:33:SMC_GetPowerModeState	16	static
+C:\Users\Daniel\Downloads\workspace_mcxc444\SD2_MCXC444_CLOCK\CMSIS/core_cm0plus.h:866:22:__NVIC_SetPriority	24	static
+C:\Users\Daniel\Downloads\workspace_mcxc444\SD2_MCXC444_CLOCK\CMSIS/core_cm0plus.h:1074:26:SysTick_Config	16	static
+C:\Users\Daniel\Downloads\workspace_mcxc444\SD2_MCXC444_CLOCK\drivers/fsl_smc.h:256:20:SMC_SetPowerModeProtection	16	static
+C:\Users\Daniel\Downloads\workspace_mcxc444\SD2_MCXC444_CLOCK\drivers/fsl_smc.h:275:33:SMC_GetPowerModeState	16	static
 ../source/ejemplo_clock.c:96:5:main	24	static
-../source/ejemplo_clock.c:171:6:SysTick_Handler	8	static
+../source/ejemplo_clock.c:168:6:SysTick_Handler	8	static

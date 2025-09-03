@@ -1,4 +1,4 @@
-C:\Users\Daniel\Downloads\workspace_mcxc444\frdmmcxc444_power_mode_switch2\CMSIS/core_cm0plus.h:757:22:__NVIC_EnableIRQ	16	static
+C:\Users\Daniel\Downloads\workspace_mcxc444\SD2_MCXC444_CLOCK\CMSIS/core_cm0plus.h:757:22:__NVIC_EnableIRQ	16	static
 ../drivers/fsl_clock.h:437:20:CLOCK_EnableClock	24	static
 ../drivers/fsl_clock.h:448:20:CLOCK_DisableClock	24	static
 ../drivers/fsl_common_arm.h:672:24:EnableIRQ	24	static

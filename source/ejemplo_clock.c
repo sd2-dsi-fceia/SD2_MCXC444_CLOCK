@@ -98,32 +98,30 @@ int main(void) {
 	uint32_t freq = 0;
 	smc_power_state_t currentPowerState;
 
-	PRINTF("\r\n####################  Ejemplo Clock - SD2 ####################\n\r\n");
+	/* Init board hardware. */
+	BOARD_InitBootClocks();
+
+	BOARD_InitHardware();
+	board_init();
+	key_init();
+
+
+	PRINTF("\r\n####  Ejemplo Clock - SD2  ####\n\r\n");
 
 	currentPowerState = SMC_GetPowerModeState(SMC);
 	APP_ShowPowerMode(currentPowerState);
 	PRINTF("    Clock luego del Reset (FEI)\n");
 
 	freq = CLOCK_GetFreq(kCLOCK_CoreSysClk);
-	PRINTF("    Core Clock = %dHz \r\r", freq);
+	PRINTF("    Core Clock = %dMHz \r\r", freq/1000000);
 
-	/* Init board hardware. */
-    BOARD_InitBootClocks();
 
     /* Se habilita la posibilidad de operar con todos los modos de bajo consumo */
     SMC_SetPowerModeProtection(SMC, kSMC_AllowPowerModeAll);
 
     PRINTF("    Clock a max. frec. (PEE)\n");
     freq = CLOCK_GetFreq(kCLOCK_CoreSysClk);
-    PRINTF("    Core Clock = %dHz \r\r", freq);
-
-
-    BOARD_InitHardware();
-    board_init();
-    key_init();
-
-    /* Init FSL debug console. */
-    BOARD_InitDebugConsole();
+    PRINTF("    Core Clock = %dMHz \r\r", freq/1000000);
 
 
     /* inicializa interrupción de systick cada 1 ms */
@@ -139,29 +137,28 @@ int main(void) {
 
     	if (key_getPressEv(BOARD_SW_ID_2))
     	{
-    		board_setLed(BOARD_LED_ID_AZUL, BOARD_LED_MSG_TOGGLE);
 
     		APP_PowerModeSwitch(kSMC_PowerStateVlpr, kAPP_PowerModeRun);
-
+    		APP_PowerPostSwitchHook(kSMC_PowerStateVlpr, kAPP_PowerModeRun);
 
     		currentPowerState = SMC_GetPowerModeState(SMC);
     		APP_ShowPowerMode(currentPowerState);
 
     		freq = CLOCK_GetFreq(kCLOCK_CoreSysClk);
-    		PRINTF("    Core Clock = %dHz \r\r", freq);
+    		PRINTF("    Core Clock = %dMHz \r\r", freq/1000000);
     	}
 
     	if (key_getPressEv(BOARD_SW_ID_3))
 		{
 
-    		board_setLed(BOARD_LED_ID_VERDE, BOARD_LED_MSG_TOGGLE);
     		APP_PowerModeSwitch(kSMC_PowerStateRun, kAPP_PowerModeVlpr);
+    		APP_PowerPostSwitchHook(kSMC_PowerStateRun, kAPP_PowerModeVlpr);
 
     		currentPowerState = SMC_GetPowerModeState(SMC);
     		APP_ShowPowerMode(currentPowerState);
 
     		freq = CLOCK_GetFreq(kCLOCK_CoreSysClk);
-    		PRINTF("    Core Clock = %dHz \r\r", freq);
+    		PRINTF("    Core Clock = %dMHz \r\r", freq/1000000);
 		}
     }
 
