@@ -4129,7 +4129,7 @@ END GROUP
                 0x20006000                        __top_SRAM = 0x20006000
                 0x20006000                        __top_RAM = 0x20006000
 
-.text           0x00000000     0x3904
+.text           0x00000000     0x3924
  FILL mask 0xff
                 0x00000000                        __vectors_start__ = ABSOLUTE (.)
  *(SORT_BY_ALIGNMENT(.isr_vector))
@@ -4139,7 +4139,7 @@ END GROUP
                 0x000000c0                        . = ALIGN (0x4)
                 0x000000c0                        __section_table_start = .
                 0x000000c0                        __data_section_table = .
-                0x000000c0        0x4 LONG 0x3904 LOADADDR (.data)
+                0x000000c0        0x4 LONG 0x3924 LOADADDR (.data)
                 0x000000c4        0x4 LONG 0x1fffe080 ADDR (.data)
                 0x000000c8        0x4 LONG 0x1c SIZEOF (.data)
                 0x000000cc                        __data_section_table_end = .
@@ -4269,428 +4269,428 @@ END GROUP
                 0x00000924       0xdc ./source/ejemplo_clock.o
  .text.SysTick_Config
                 0x00000a00       0x48 ./source/ejemplo_clock.o
- .text.main     0x00000a48      0x190 ./source/ejemplo_clock.o
+ .text.main     0x00000a48      0x194 ./source/ejemplo_clock.o
                 0x00000a48                main
  .text.SysTick_Handler
-                0x00000bd8       0x24 ./source/ejemplo_clock.o
-                0x00000bd8                SysTick_Handler
+                0x00000bdc       0x24 ./source/ejemplo_clock.o
+                0x00000bdc                SysTick_Handler
  .text.key_init
-                0x00000bfc       0x40 ./source/key.o
-                0x00000bfc                key_init
+                0x00000c00       0x40 ./source/key.o
+                0x00000c00                key_init
  .text.key_getPressEv
-                0x00000c3c       0x44 ./source/key.o
-                0x00000c3c                key_getPressEv
+                0x00000c40       0x44 ./source/key.o
+                0x00000c40                key_getPressEv
  .text.key_periodicTask1ms
-                0x00000c80       0x98 ./source/key.o
-                0x00000c80                key_periodicTask1ms
+                0x00000c84       0x98 ./source/key.o
+                0x00000c84                key_periodicTask1ms
  .text.PORT_SetPinInterruptConfig
-                0x00000d18       0x40 ./source/power_mode_switch.o
+                0x00000d1c       0x40 ./source/power_mode_switch.o
  .text.LLWU_IRQHandler
-                0x00000d58       0x70 ./source/power_mode_switch.o
-                0x00000d58                LLWU_IRQHandler
+                0x00000d5c       0x70 ./source/power_mode_switch.o
+                0x00000d5c                LLWU_IRQHandler
  .text.LPTMR0_IRQHandler
-                0x00000dc8       0x3c ./source/power_mode_switch.o
-                0x00000dc8                LPTMR0_IRQHandler
+                0x00000dcc       0x3c ./source/power_mode_switch.o
+                0x00000dcc                LPTMR0_IRQHandler
  .text.PORTC_PORTD_IRQHandler
-                0x00000e04       0x34 ./source/power_mode_switch.o
-                0x00000e04                PORTC_PORTD_IRQHandler
+                0x00000e08       0x34 ./source/power_mode_switch.o
+                0x00000e08                PORTC_PORTD_IRQHandler
  .text.APP_ShowPowerMode
-                0x00000e38       0x4c ./source/power_mode_switch.o
-                0x00000e38                APP_ShowPowerMode
+                0x00000e3c       0x4c ./source/power_mode_switch.o
+                0x00000e3c                APP_ShowPowerMode
  .text.APP_PowerModeSwitch
-                0x00000e84      0x14c ./source/power_mode_switch.o
-                0x00000e84                APP_PowerModeSwitch
+                0x00000e88      0x14c ./source/power_mode_switch.o
+                0x00000e88                APP_PowerModeSwitch
  .text.HardFault_Handler
-                0x00000fd0       0x38 ./source/semihost_hardfault.o
-                0x00000fd0                HardFault_Handler
+                0x00000fd4       0x38 ./source/semihost_hardfault.o
+                0x00000fd4                HardFault_Handler
  .text.CLOCK_SetEr32kClock
-                0x00001008       0x34 ./drivers/fsl_clock.o
+                0x0000100c       0x34 ./drivers/fsl_clock.o
  .text.CLOCK_GetLircClkFreq
-                0x0000103c       0x50 ./drivers/fsl_clock.o
+                0x00001040       0x50 ./drivers/fsl_clock.o
  .text.CLOCK_GetOsc0ErClkFreq
-                0x0000108c       0x44 ./drivers/fsl_clock.o
-                0x0000108c                CLOCK_GetOsc0ErClkFreq
+                0x00001090       0x44 ./drivers/fsl_clock.o
+                0x00001090                CLOCK_GetOsc0ErClkFreq
  .text.CLOCK_GetEr32kClkFreq
-                0x000010d0       0x78 ./drivers/fsl_clock.o
-                0x000010d0                CLOCK_GetEr32kClkFreq
+                0x000010d4       0x78 ./drivers/fsl_clock.o
+                0x000010d4                CLOCK_GetEr32kClkFreq
  .text.CLOCK_GetFreq
-                0x00001148       0xc0 ./drivers/fsl_clock.o
-                0x00001148                CLOCK_GetFreq
+                0x0000114c       0xc0 ./drivers/fsl_clock.o
+                0x0000114c                CLOCK_GetFreq
  .text.CLOCK_SetSimConfig
-                0x00001208       0x2c ./drivers/fsl_clock.o
-                0x00001208                CLOCK_SetSimConfig
+                0x0000120c       0x2c ./drivers/fsl_clock.o
+                0x0000120c                CLOCK_SetSimConfig
  .text.CLOCK_GetInternalRefClkFreq
-                0x00001234       0x48 ./drivers/fsl_clock.o
-                0x00001234                CLOCK_GetInternalRefClkFreq
+                0x00001238       0x48 ./drivers/fsl_clock.o
+                0x00001238                CLOCK_GetInternalRefClkFreq
  .text.CLOCK_GetPeriphClkFreq
-                0x0000127c       0x3c ./drivers/fsl_clock.o
-                0x0000127c                CLOCK_GetPeriphClkFreq
+                0x00001280       0x3c ./drivers/fsl_clock.o
+                0x00001280                CLOCK_GetPeriphClkFreq
  .text.CLOCK_GetOutClkFreq
-                0x000012b8       0x7c ./drivers/fsl_clock.o
-                0x000012b8                CLOCK_GetOutClkFreq
+                0x000012bc       0x7c ./drivers/fsl_clock.o
+                0x000012bc                CLOCK_GetOutClkFreq
  .text.CLOCK_SetMcgliteConfig
-                0x00001334      0x110 ./drivers/fsl_clock.o
-                0x00001334                CLOCK_SetMcgliteConfig
+                0x00001338      0x110 ./drivers/fsl_clock.o
+                0x00001338                CLOCK_SetMcgliteConfig
  .text.GPIO_PinInit
-                0x00001444       0x70 ./drivers/fsl_gpio.o
-                0x00001444                GPIO_PinInit
+                0x00001448       0x70 ./drivers/fsl_gpio.o
+                0x00001448                GPIO_PinInit
  .text.CLOCK_EnableClock
-                0x000014b4       0x34 ./drivers/fsl_lpuart.o
+                0x000014b8       0x34 ./drivers/fsl_lpuart.o
  .text.LPUART_GetInstance
-                0x000014e8       0x4c ./drivers/fsl_lpuart.o
-                0x000014e8                LPUART_GetInstance
+                0x000014ec       0x4c ./drivers/fsl_lpuart.o
+                0x000014ec                LPUART_GetInstance
  .text.LPUART_Init
-                0x00001534      0x2c4 ./drivers/fsl_lpuart.o
-                0x00001534                LPUART_Init
+                0x00001538      0x2c4 ./drivers/fsl_lpuart.o
+                0x00001538                LPUART_Init
  .text.LPUART_GetDefaultConfig
-                0x000017f8       0x68 ./drivers/fsl_lpuart.o
-                0x000017f8                LPUART_GetDefaultConfig
+                0x000017fc       0x68 ./drivers/fsl_lpuart.o
+                0x000017fc                LPUART_GetDefaultConfig
  .text.LPUART_GetStatusFlags
-                0x00001860       0x24 ./drivers/fsl_lpuart.o
-                0x00001860                LPUART_GetStatusFlags
+                0x00001864       0x24 ./drivers/fsl_lpuart.o
+                0x00001864                LPUART_GetStatusFlags
  .text.LPUART_ClearStatusFlags
-                0x00001884       0x54 ./drivers/fsl_lpuart.o
-                0x00001884                LPUART_ClearStatusFlags
+                0x00001888       0x54 ./drivers/fsl_lpuart.o
+                0x00001888                LPUART_ClearStatusFlags
  .text.LPUART_WriteBlocking
-                0x000018d8       0x6c ./drivers/fsl_lpuart.o
-                0x000018d8                LPUART_WriteBlocking
+                0x000018dc       0x6c ./drivers/fsl_lpuart.o
+                0x000018dc                LPUART_WriteBlocking
  .text.LPUART_ReadBlocking
-                0x00001944      0x11c ./drivers/fsl_lpuart.o
-                0x00001944                LPUART_ReadBlocking
+                0x00001948      0x11c ./drivers/fsl_lpuart.o
+                0x00001948                LPUART_ReadBlocking
  .text.LPUART0_DriverIRQHandler
-                0x00001a60       0x24 ./drivers/fsl_lpuart.o
-                0x00001a60                LPUART0_DriverIRQHandler
+                0x00001a64       0x24 ./drivers/fsl_lpuart.o
+                0x00001a64                LPUART0_DriverIRQHandler
  .text.LPUART1_DriverIRQHandler
-                0x00001a84       0x24 ./drivers/fsl_lpuart.o
-                0x00001a84                LPUART1_DriverIRQHandler
+                0x00001a88       0x24 ./drivers/fsl_lpuart.o
+                0x00001a88                LPUART1_DriverIRQHandler
  .text.SMC_EnterStopRamFunc
-                0x00001aa8       0x20 ./drivers/fsl_smc.o
+                0x00001aac       0x20 ./drivers/fsl_smc.o
  .text.SMC_PreEnterStopModes
-                0x00001ac8       0x20 ./drivers/fsl_smc.o
-                0x00001ac8                SMC_PreEnterStopModes
+                0x00001acc       0x20 ./drivers/fsl_smc.o
+                0x00001acc                SMC_PreEnterStopModes
  .text.SMC_PostExitStopModes
-                0x00001ae8       0x20 ./drivers/fsl_smc.o
-                0x00001ae8                SMC_PostExitStopModes
+                0x00001aec       0x20 ./drivers/fsl_smc.o
+                0x00001aec                SMC_PostExitStopModes
  .text.SMC_PreEnterWaitModes
-                0x00001b08       0x20 ./drivers/fsl_smc.o
-                0x00001b08                SMC_PreEnterWaitModes
+                0x00001b0c       0x20 ./drivers/fsl_smc.o
+                0x00001b0c                SMC_PreEnterWaitModes
  .text.SMC_PostExitWaitModes
-                0x00001b28       0x20 ./drivers/fsl_smc.o
-                0x00001b28                SMC_PostExitWaitModes
+                0x00001b2c       0x20 ./drivers/fsl_smc.o
+                0x00001b2c                SMC_PostExitWaitModes
  .text.SMC_SetPowerModeWait
-                0x00001b48       0x30 ./drivers/fsl_smc.o
-                0x00001b48                SMC_SetPowerModeWait
+                0x00001b4c       0x30 ./drivers/fsl_smc.o
+                0x00001b4c                SMC_SetPowerModeWait
  .text.SMC_SetPowerModeStop
-                0x00001b78       0xa0 ./drivers/fsl_smc.o
-                0x00001b78                SMC_SetPowerModeStop
+                0x00001b7c       0xa0 ./drivers/fsl_smc.o
+                0x00001b7c                SMC_SetPowerModeStop
  .text.SMC_SetPowerModeVlpw
-                0x00001c18       0x30 ./drivers/fsl_smc.o
-                0x00001c18                SMC_SetPowerModeVlpw
+                0x00001c1c       0x30 ./drivers/fsl_smc.o
+                0x00001c1c                SMC_SetPowerModeVlpw
  .text.SMC_SetPowerModeVlps
-                0x00001c48       0x6c ./drivers/fsl_smc.o
-                0x00001c48                SMC_SetPowerModeVlps
+                0x00001c4c       0x6c ./drivers/fsl_smc.o
+                0x00001c4c                SMC_SetPowerModeVlps
  .text.SMC_SetPowerModeLls
-                0x00001cb4       0x6c ./drivers/fsl_smc.o
-                0x00001cb4                SMC_SetPowerModeLls
+                0x00001cb8       0x6c ./drivers/fsl_smc.o
+                0x00001cb8                SMC_SetPowerModeLls
  .text.SMC_SetPowerModeVlls
-                0x00001d20       0xc8 ./drivers/fsl_smc.o
-                0x00001d20                SMC_SetPowerModeVlls
+                0x00001d24       0xc8 ./drivers/fsl_smc.o
+                0x00001d24                SMC_SetPowerModeVlls
  .text.SystemInit
-                0x00001de8       0x40 ./device/system_MCXC444.o
-                0x00001de8                SystemInit
+                0x00001dec       0x40 ./device/system_MCXC444.o
+                0x00001dec                SystemInit
  .text.HAL_UartGetStatus
-                0x00001e28       0x34 ./component/uart/fsl_adapter_lpuart.o
+                0x00001e2c       0x34 ./component/uart/fsl_adapter_lpuart.o
  .text.HAL_UartInitCommon
-                0x00001e5c       0xa0 ./component/uart/fsl_adapter_lpuart.o
+                0x00001e60       0xa0 ./component/uart/fsl_adapter_lpuart.o
  .text.HAL_UartInit
-                0x00001efc       0x98 ./component/uart/fsl_adapter_lpuart.o
-                0x00001efc                HAL_UartInit
+                0x00001f00       0x98 ./component/uart/fsl_adapter_lpuart.o
+                0x00001f00                HAL_UartInit
  .text.HAL_UartReceiveBlocking
-                0x00001f94       0x78 ./component/uart/fsl_adapter_lpuart.o
-                0x00001f94                HAL_UartReceiveBlocking
+                0x00001f98       0x78 ./component/uart/fsl_adapter_lpuart.o
+                0x00001f98                HAL_UartReceiveBlocking
  .text.HAL_UartSendBlocking
-                0x0000200c       0x6c ./component/uart/fsl_adapter_lpuart.o
-                0x0000200c                HAL_UartSendBlocking
+                0x00002010       0x6c ./component/uart/fsl_adapter_lpuart.o
+                0x00002010                HAL_UartSendBlocking
  .text.CLOCK_SetSimSafeDivs
-                0x00002078       0x20 ./board/clock_config.o
+                0x0000207c       0x20 ./board/clock_config.o
  .text.BOARD_BootClockRUN
-                0x00002098       0x34 ./board/clock_config.o
-                0x00002098                BOARD_BootClockRUN
+                0x0000209c       0x34 ./board/clock_config.o
+                0x0000209c                BOARD_BootClockRUN
  .text.__NVIC_ClearPendingIRQ
-                0x000020cc       0x38 ./board/hardware_init.o
+                0x000020d0       0x38 ./board/hardware_init.o
  .text.CLOCK_SetLpuart0Clock
-                0x00002104       0x38 ./board/hardware_init.o
+                0x00002108       0x38 ./board/hardware_init.o
  .text.PORT_SetPinMux
-                0x0000213c       0x40 ./board/hardware_init.o
+                0x00002140       0x40 ./board/hardware_init.o
  .text.BOARD_InitHardware
-                0x0000217c       0x4c ./board/hardware_init.o
-                0x0000217c                BOARD_InitHardware
+                0x00002180       0x4c ./board/hardware_init.o
+                0x00002180                BOARD_InitHardware
  .text.APP_PowerPostSwitchHook
-                0x000021c8       0x78 ./board/hardware_init.o
-                0x000021c8                APP_PowerPostSwitchHook
+                0x000021cc       0x78 ./board/hardware_init.o
+                0x000021cc                APP_PowerPostSwitchHook
  .text.CLOCK_EnableClock
-                0x00002240       0x34 ./board/pin_mux.o
+                0x00002244       0x34 ./board/pin_mux.o
  .text.PORT_SetPinConfig
-                0x00002274       0x38 ./board/pin_mux.o
+                0x00002278       0x38 ./board/pin_mux.o
  .text.PORT_SetPinMux
-                0x000022ac       0x40 ./board/pin_mux.o
+                0x000022b0       0x40 ./board/pin_mux.o
  .text.BOARD_InitPins
-                0x000022ec       0x94 ./board/pin_mux.o
-                0x000022ec                BOARD_InitPins
- .text._initio  0x00002380       0x7c C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(initio.o)
-                0x00002380                _initio
- .text.setvbuf  0x000023fc       0x4c C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(setvbuf.o)
-                0x000023fc                setvbuf
- .text.strlen   0x00002448       0x5c C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(strlen.o)
-                0x00002448                strlen
+                0x000022f0       0x94 ./board/pin_mux.o
+                0x000022f0                BOARD_InitPins
+ .text._initio  0x00002384       0x7c C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(initio.o)
+                0x00002384                _initio
+ .text.setvbuf  0x00002400       0x4c C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(setvbuf.o)
+                0x00002400                setvbuf
+ .text.strlen   0x0000244c       0x5c C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(strlen.o)
+                0x0000244c                strlen
  .text._deferredlazyseek
-                0x000024a4       0x44 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(_deferredlazyseek.o)
-                0x000024a4                _deferredlazyseek
- .text._fdopen  0x000024e8       0x74 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(_fdopen.o)
-                0x000024e8                _fdopen
- .text._fflush  0x0000255c       0x5c C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(_fflush.o)
-                0x0000255c                _fflush
+                0x000024a8       0x44 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(_deferredlazyseek.o)
+                0x000024a8                _deferredlazyseek
+ .text._fdopen  0x000024ec       0x74 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(_fdopen.o)
+                0x000024ec                _fdopen
+ .text._fflush  0x00002560       0x5c C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(_fflush.o)
+                0x00002560                _fflush
  .text._Cwritebuf
-                0x000025b8       0x68 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(_writebuf.o)
-                0x000025b8                _Cwritebuf
- .text.fclose   0x00002620       0x5c C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(fclose.o)
-                0x00002620                fclose
- .text.fflush   0x0000267c       0x40 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(fflush.o)
-                0x0000267c                fflush
- .text.fseek    0x000026bc       0xec C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(fseek.o)
-                0x000026bc                fseek
- .text.ftell    0x000027a8       0x4c C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(ftell.o)
-                0x000027a8                ftell
+                0x000025bc       0x68 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(_writebuf.o)
+                0x000025bc                _Cwritebuf
+ .text.fclose   0x00002624       0x5c C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(fclose.o)
+                0x00002624                fclose
+ .text.fflush   0x00002680       0x40 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(fflush.o)
+                0x00002680                fflush
+ .text.fseek    0x000026c0       0xec C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(fseek.o)
+                0x000026c0                fseek
+ .text.ftell    0x000027ac       0x4c C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(ftell.o)
+                0x000027ac                ftell
  .text._do_fflush
-                0x000027f4       0x48 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(_do_fflush.o)
-                0x000027f4                _do_fflush
+                0x000027f8       0x48 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(_do_fflush.o)
+                0x000027f8                _do_fflush
  .text.DbgConsole_Printf
-                0x0000283c       0x32 ./utilities/debug_console_lite/fsl_debug_console.o
-                0x0000283c                DbgConsole_Printf
+                0x00002840       0x32 ./utilities/debug_console_lite/fsl_debug_console.o
+                0x00002840                DbgConsole_Printf
  .text.DbgConsole_PrintfPaddingCharacter
-                0x0000286e       0x48 ./utilities/debug_console_lite/fsl_debug_console.o
+                0x00002872       0x48 ./utilities/debug_console_lite/fsl_debug_console.o
  .text.DbgConsole_ConvertRadixNumToString
-                0x000028b6       0xc2 ./utilities/debug_console_lite/fsl_debug_console.o
+                0x000028ba       0xc2 ./utilities/debug_console_lite/fsl_debug_console.o
  .text.DbgConsole_PrintfFormattedData
-                0x00002978      0x3da ./utilities/debug_console_lite/fsl_debug_console.o
+                0x0000297c      0x3da ./utilities/debug_console_lite/fsl_debug_console.o
  .text.fsl_assert_hook
-                0x00002d52       0x16 ./utilities/fsl_assert.o
-                0x00002d52                fsl_assert_hook
+                0x00002d56       0x16 ./utilities/fsl_assert.o
+                0x00002d56                fsl_assert_hook
  .text.GPIO_PortSet
-                0x00002d68       0x18 ./source/SD2_board.o
+                0x00002d6c       0x18 ./source/SD2_board.o
  .text.GPIO_PortClear
-                0x00002d80       0x18 ./source/SD2_board.o
+                0x00002d84       0x18 ./source/SD2_board.o
  .text.GPIO_PortToggle
-                0x00002d98       0x18 ./source/SD2_board.o
+                0x00002d9c       0x18 ./source/SD2_board.o
  .text.GPIO_PinRead
-                0x00002db0       0x20 ./source/SD2_board.o
+                0x00002db4       0x20 ./source/SD2_board.o
  .text.SMC_SetPowerModeProtection
-                0x00002dd0       0x1e ./source/ejemplo_clock.o
+                0x00002dd4       0x1e ./source/ejemplo_clock.o
  .text.SMC_GetPowerModeState
-                0x00002dee       0x16 ./source/ejemplo_clock.o
+                0x00002df2       0x16 ./source/ejemplo_clock.o
  .text.SMC_GetPowerModeState
-                0x00002e04       0x16 ./source/power_mode_switch.o
+                0x00002e08       0x16 ./source/power_mode_switch.o
  .text.LLWU_GetInternalWakeupModuleFlag
-                0x00002e1a       0x32 ./source/power_mode_switch.o
+                0x00002e1e       0x32 ./source/power_mode_switch.o
  .text.LPTMR_DisableInterrupts
-                0x00002e4c       0x30 ./source/power_mode_switch.o
+                0x00002e50       0x30 ./source/power_mode_switch.o
  .text.LPTMR_GetEnabledInterrupts
-                0x00002e7c       0x18 ./source/power_mode_switch.o
+                0x00002e80       0x18 ./source/power_mode_switch.o
  .text.LPTMR_ClearStatusFlags
-                0x00002e94       0x1e ./source/power_mode_switch.o
+                0x00002e98       0x1e ./source/power_mode_switch.o
  .text.LPTMR_StopTimer
-                0x00002eb2       0x2c ./source/power_mode_switch.o
+                0x00002eb6       0x2c ./source/power_mode_switch.o
  .text.PORT_GetPinsInterruptFlags
-                0x00002ede       0x16 ./source/power_mode_switch.o
+                0x00002ee2       0x16 ./source/power_mode_switch.o
  .text.PORT_ClearPinsInterruptFlags
-                0x00002ef4       0x1a ./source/power_mode_switch.o
+                0x00002ef8       0x1a ./source/power_mode_switch.o
  .text.GPIO_PinWrite
-                0x00002f0e       0x34 ./drivers/fsl_gpio.o
+                0x00002f12       0x34 ./drivers/fsl_gpio.o
  .text.GPIO_PortClockEnable
-                0x00002f42       0x16 ./drivers/fsl_gpio.o
+                0x00002f46       0x16 ./drivers/fsl_gpio.o
  .text.LLWU_GetExternalWakeupPinFlag
-                0x00002f58       0x74 ./drivers/fsl_llwu.o
-                0x00002f58                LLWU_GetExternalWakeupPinFlag
+                0x00002f5c       0x74 ./drivers/fsl_llwu.o
+                0x00002f5c                LLWU_GetExternalWakeupPinFlag
  .text.LLWU_ClearExternalWakeupPinFlag
-                0x00002fcc       0x4c ./drivers/fsl_llwu.o
-                0x00002fcc                LLWU_ClearExternalWakeupPinFlag
+                0x00002fd0       0x4c ./drivers/fsl_llwu.o
+                0x00002fd0                LLWU_ClearExternalWakeupPinFlag
  .text.DisableGlobalIRQ
-                0x00003018       0x1e ./drivers/fsl_smc.o
+                0x0000301c       0x1e ./drivers/fsl_smc.o
  .text.EnableGlobalIRQ
-                0x00003036       0x1c ./drivers/fsl_smc.o
+                0x0000303a       0x1c ./drivers/fsl_smc.o
  .text.SMC_SetPowerModeRun
-                0x00003052       0x38 ./drivers/fsl_smc.o
-                0x00003052                SMC_SetPowerModeRun
+                0x00003056       0x38 ./drivers/fsl_smc.o
+                0x00003056                SMC_SetPowerModeRun
  .text.SMC_SetPowerModeVlpr
-                0x0000308a       0x3c ./drivers/fsl_smc.o
-                0x0000308a                SMC_SetPowerModeVlpr
+                0x0000308e       0x3c ./drivers/fsl_smc.o
+                0x0000308e                SMC_SetPowerModeVlpr
  .text.SystemInitHook
-                0x000030c6        0xa ./device/system_MCXC444.o
-                0x000030c6                SystemInitHook
+                0x000030ca        0xa ./device/system_MCXC444.o
+                0x000030ca                SystemInitHook
  .text.BOARD_InitBootClocks
-                0x000030d0        0xe ./board/clock_config.o
-                0x000030d0                BOARD_InitBootClocks
+                0x000030d4        0xe ./board/clock_config.o
+                0x000030d4                BOARD_InitBootClocks
  .text.SMC_SetPowerModeProtection
-                0x000030de       0x1e ./board/hardware_init.o
+                0x000030e2       0x1e ./board/hardware_init.o
  .text.SMC_GetPowerModeState
-                0x000030fc       0x16 ./board/hardware_init.o
+                0x00003100       0x16 ./board/hardware_init.o
  .text.RCM_GetPreviousResetSources
-                0x00003112       0x30 ./board/hardware_init.o
+                0x00003116       0x30 ./board/hardware_init.o
  .text.PMC_ClearPeriphIOIsolationFlag
-                0x00003142       0x20 ./board/hardware_init.o
+                0x00003146       0x20 ./board/hardware_init.o
  .text.APP_InitDefaultDebugConsole
-                0x00003162       0x2c ./board/hardware_init.o
+                0x00003166       0x2c ./board/hardware_init.o
  .text.APP_InitVlprDebugConsole
-                0x0000318e       0x2c ./board/hardware_init.o
- .text.__main   0x000031ba        0xc C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_nohost_nf.a(_cr__main.o)
-                0x000031ba                __main
- .text.memcpy   0x000031c6        0x8 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(memcpy.o)
-                0x000031c6                memcpy
- .text.memset   0x000031ce        0x8 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(memset.o)
-                0x000031ce                memset
- .text.free     0x000031d6       0x2c C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(alloc.o)
-                0x000031d6                free
- .text.remove   0x00003202       0x12 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(remove.o)
-                0x00003202                remove
+                0x00003192       0x2c ./board/hardware_init.o
+ .text.__main   0x000031be        0xc C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_nohost_nf.a(_cr__main.o)
+                0x000031be                __main
+ .text.memcpy   0x000031ca        0x8 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(memcpy.o)
+                0x000031ca                memcpy
+ .text.memset   0x000031d2        0x8 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(memset.o)
+                0x000031d2                memset
+ .text.free     0x000031da       0x2c C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(alloc.o)
+                0x000031da                free
+ .text.remove   0x00003206       0x12 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(remove.o)
+                0x00003206                remove
  .text.__aeabi_division_idivmod
-                0x00003214       0x78 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libcr_eabihelpers.a(division_32.o)
-                0x00003214                __aeabi_idivmod
-                0x00003214                __aeabi_idiv
-                0x0000321a                __aeabi_uidivmod
-                0x0000321a                __aeabi_uidiv
+                0x00003218       0x78 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libcr_eabihelpers.a(division_32.o)
+                0x00003218                __aeabi_idivmod
+                0x00003218                __aeabi_idiv
+                0x0000321e                __aeabi_uidivmod
+                0x0000321e                __aeabi_uidiv
  .text.__aeabi_division_idiv0
-                0x0000328c        0x2 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libcr_eabihelpers.a(division_idiv0.o)
-                0x0000328c                __aeabi_idiv0
+                0x00003290        0x2 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libcr_eabihelpers.a(division_idiv0.o)
+                0x00003290                __aeabi_idiv0
  .text.__aeabi_memcpy
-                0x0000328e       0x2c C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libcr_eabihelpers.a(memcpy.o)
-                0x0000328e                __aeabi_memcpy4
-                0x0000328e                __aeabi_memcpy8
-                0x0000328e                __aeabi_memcpy
+                0x00003292       0x2c C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libcr_eabihelpers.a(memcpy.o)
+                0x00003292                __aeabi_memcpy4
+                0x00003292                __aeabi_memcpy8
+                0x00003292                __aeabi_memcpy
  .text.__aeabi_memset_lowlevel
-                0x000032ba       0x2a C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libcr_eabihelpers.a(memcpy.o)
-                0x000032ba                __aeabi_lowlevel_memset
+                0x000032be       0x2a C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libcr_eabihelpers.a(memcpy.o)
+                0x000032be                __aeabi_lowlevel_memset
  .text.__sys_close
-                0x000032e4        0x6 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_nohost_nf.a(__sys_close.o)
-                0x000032e4                __sys_close
+                0x000032e8        0x6 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_nohost_nf.a(__sys_close.o)
+                0x000032e8                __sys_close
  .text.__sys_flen
-                0x000032ea        0x6 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_nohost_nf.a(__sys_flen.o)
-                0x000032ea                __sys_flen
+                0x000032ee        0x6 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_nohost_nf.a(__sys_flen.o)
+                0x000032ee                __sys_flen
  .text.__sys_istty
-                0x000032f0        0x6 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_nohost_nf.a(__sys_istty.o)
-                0x000032f0                __sys_istty
+                0x000032f4        0x6 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_nohost_nf.a(__sys_istty.o)
+                0x000032f4                __sys_istty
  .text.__sys_remove
-                0x000032f6        0x6 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_nohost_nf.a(__sys_remove.o)
-                0x000032f6                __sys_remove
+                0x000032fa        0x6 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_nohost_nf.a(__sys_remove.o)
+                0x000032fa                __sys_remove
  .text.__sys_seek
-                0x000032fc        0x6 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_nohost_nf.a(__sys_seek.o)
-                0x000032fc                __sys_seek
+                0x00003300        0x6 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_nohost_nf.a(__sys_seek.o)
+                0x00003300                __sys_seek
  .text.__sys_tmpnam
-                0x00003302        0x6 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_nohost_nf.a(__sys_tmpnam.o)
-                0x00003302                __sys_tmpnam
+                0x00003306        0x6 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_nohost_nf.a(__sys_tmpnam.o)
+                0x00003306                __sys_tmpnam
  .text.__sys_write
-                0x00003308        0x4 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_nohost_nf.a(__sys_write.o)
-                0x00003308                __sys_write
+                0x0000330c        0x4 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_nohost_nf.a(__sys_write.o)
+                0x0000330c                __sys_write
  *(SORT_BY_ALIGNMENT(.rodata) SORT_BY_ALIGNMENT(.rodata.*) SORT_BY_ALIGNMENT(.constdata) SORT_BY_ALIGNMENT(.constdata.*))
  .rodata.__assertion_failed.str1.4
-                0x0000330c      0x4f7 ./utilities/fsl_assert.o
+                0x00003310      0x513 ./utilities/fsl_assert.o
                                  0x14 (size before relaxing)
  .rodata.PORT_SetPinConfig.str1.4
-                0x00003803       0x5e ./source/SD2_board.o
- *fill*         0x00003803        0x1 ff
+                0x00003823       0x5e ./source/SD2_board.o
+ *fill*         0x00003823        0x1 ff
  .rodata.board_gpioLeds
-                0x00003804       0x24 ./source/SD2_board.o
+                0x00003824       0x24 ./source/SD2_board.o
  .rodata.board_gpioSw
-                0x00003828       0x18 ./source/SD2_board.o
- .rodata        0x00003840        0x2 ./source/SD2_board.o
- *fill*         0x00003842        0x2 ff
- .rodata        0x00003844        0xe ./source/clock_mcglite.o
+                0x00003848       0x18 ./source/SD2_board.o
+ .rodata        0x00003860        0x2 ./source/SD2_board.o
+ *fill*         0x00003862        0x2 ff
+ .rodata        0x00003864        0xe ./source/clock_mcglite.o
  .rodata.main.str1.4
-                0x00003852       0x86 ./source/ejemplo_clock.o
+                0x00003872       0xa2 ./source/ejemplo_clock.o
  .rodata.APP_ShowPowerMode.str1.4
-                0x00003852       0x47 ./source/power_mode_switch.o
+                0x00003872       0x47 ./source/power_mode_switch.o
  .rodata.APP_PowerModeSwitch.str1.4
-                0x00003852        0xc ./source/power_mode_switch.o
- *fill*         0x00003852        0x2 ff
+                0x00003872        0xc ./source/power_mode_switch.o
+ *fill*         0x00003872        0x2 ff
  .rodata.APP_PowerModeSwitch
-                0x00003854       0x28 ./source/power_mode_switch.o
+                0x00003874       0x28 ./source/power_mode_switch.o
  .rodata.CLOCK_GetOsc0ErClkFreq.str1.4
-                0x0000387c       0x1e ./drivers/fsl_clock.o
+                0x0000389c       0x1e ./drivers/fsl_clock.o
  .rodata.CLOCK_GetEr32kClkFreq.str1.4
-                0x0000387c       0x1f ./drivers/fsl_clock.o
+                0x0000389c       0x1f ./drivers/fsl_clock.o
  .rodata.CLOCK_GetFreq
-                0x0000387c       0x50 ./drivers/fsl_clock.o
+                0x0000389c       0x50 ./drivers/fsl_clock.o
  .rodata.CLOCK_GetOutClkFreq.str1.4
-                0x000038cc       0x1e ./drivers/fsl_clock.o
+                0x000038ec       0x1e ./drivers/fsl_clock.o
  .rodata.CLOCK_SetMcgliteConfig.str1.4
-                0x000038cc       0x1f ./drivers/fsl_clock.o
+                0x000038ec       0x1f ./drivers/fsl_clock.o
  .rodata.lircFreqs.0
-                0x000038cc        0x8 ./drivers/fsl_clock.o
+                0x000038ec        0x8 ./drivers/fsl_clock.o
  .rodata.GPIO_PinInit.str1.4
-                0x000038d4       0x20 ./drivers/fsl_gpio.o
+                0x000038f4       0x20 ./drivers/fsl_gpio.o
  .rodata.s_lpuartBases
-                0x000038d4        0x8 ./drivers/fsl_lpuart.o
+                0x000038f4        0x8 ./drivers/fsl_lpuart.o
  .rodata.s_lpuartClock
-                0x000038dc        0x8 ./drivers/fsl_lpuart.o
+                0x000038fc        0x8 ./drivers/fsl_lpuart.o
  .rodata.LPUART_GetInstance.str1.4
-                0x000038e4       0x38 ./drivers/fsl_lpuart.o
+                0x00003904       0x38 ./drivers/fsl_lpuart.o
  .rodata.LPUART_Init.str1.4
-                0x000038e4       0x51 ./drivers/fsl_lpuart.o
+                0x00003904       0x51 ./drivers/fsl_lpuart.o
  .rodata.LPUART_GetDefaultConfig.str1.4
-                0x000038e4       0x22 ./drivers/fsl_lpuart.o
+                0x00003904       0x22 ./drivers/fsl_lpuart.o
  .rodata.LPUART_WriteBlocking.str1.4
-                0x000038e4       0x21 ./drivers/fsl_lpuart.o
+                0x00003904       0x21 ./drivers/fsl_lpuart.o
  .rodata.LPUART_ReadBlocking.str1.4
-                0x000038e4       0x21 ./drivers/fsl_lpuart.o
+                0x00003904       0x21 ./drivers/fsl_lpuart.o
  .rodata.s_LpuartAdapterBase
-                0x000038e4        0x8 ./component/uart/fsl_adapter_lpuart.o
+                0x00003904        0x8 ./component/uart/fsl_adapter_lpuart.o
  .rodata.HAL_UartInit.str1.4
-                0x000038ec      0x116 ./component/uart/fsl_adapter_lpuart.o
+                0x0000390c      0x116 ./component/uart/fsl_adapter_lpuart.o
  .rodata.HAL_UartReceiveBlocking.str1.4
-                0x000038ec       0x7b ./component/uart/fsl_adapter_lpuart.o
+                0x0000390c       0x7b ./component/uart/fsl_adapter_lpuart.o
  .rodata.HAL_UartSendBlocking.str1.4
-                0x000038ec       0x7b ./component/uart/fsl_adapter_lpuart.o
+                0x0000390c       0x7b ./component/uart/fsl_adapter_lpuart.o
  .rodata.mcgliteConfig_BOARD_BootClockRUN
-                0x000038ec        0x6 ./board/clock_config.o
-                0x000038ec                mcgliteConfig_BOARD_BootClockRUN
- *fill*         0x000038f2        0x2 ff
+                0x0000390c        0x6 ./board/clock_config.o
+                0x0000390c                mcgliteConfig_BOARD_BootClockRUN
+ *fill*         0x00003912        0x2 ff
  .rodata.simConfig_BOARD_BootClockRUN
-                0x000038f4        0x8 ./board/clock_config.o
-                0x000038f4                simConfig_BOARD_BootClockRUN
+                0x00003914        0x8 ./board/clock_config.o
+                0x00003914                simConfig_BOARD_BootClockRUN
  .rodata.PORT_SetPinConfig.str1.4
-                0x000038fc       0x5e ./board/pin_mux.o
+                0x0000391c       0x5e ./board/pin_mux.o
  .rodata.__num_Ciob_streams
-                0x000038fc        0x4 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_nohost_nf.a(__ciob.o)
-                0x000038fc                __num_Ciob_streams
+                0x0000391c        0x4 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_nohost_nf.a(__ciob.o)
+                0x0000391c                __num_Ciob_streams
  .rodata._initio.str1.1
-                0x00003900        0x4 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(initio.o)
-                0x0000395c                        . = ALIGN (0x4)
+                0x00003920        0x4 C:/nxp/MCUXpressoIDE_25.6.136/ide/plugins/com.nxp.mcuxpresso.tools.win32_25.6.0.202501151204/tools/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libcr_c.a(initio.o)
+                0x0000397c                        . = ALIGN (0x4)
 
-.glue_7         0x00003904        0x0
- .glue_7        0x00003904        0x0 linker stubs
+.glue_7         0x00003924        0x0
+ .glue_7        0x00003924        0x0 linker stubs
 
-.glue_7t        0x00003904        0x0
- .glue_7t       0x00003904        0x0 linker stubs
+.glue_7t        0x00003924        0x0
+ .glue_7t       0x00003924        0x0 linker stubs
 
-.vfp11_veneer   0x00003904        0x0
- .vfp11_veneer  0x00003904        0x0 linker stubs
+.vfp11_veneer   0x00003924        0x0
+ .vfp11_veneer  0x00003924        0x0 linker stubs
 
-.v4_bx          0x00003904        0x0
- .v4_bx         0x00003904        0x0 linker stubs
+.v4_bx          0x00003924        0x0
+ .v4_bx         0x00003924        0x0 linker stubs
 
-.iplt           0x00003904        0x0
- .iplt          0x00003904        0x0 ./utilities/debug_console_lite/fsl_debug_console.o
+.iplt           0x00003924        0x0
+ .iplt          0x00003924        0x0 ./utilities/debug_console_lite/fsl_debug_console.o
 
-.rel.dyn        0x00003904        0x0
- .rel.iplt      0x00003904        0x0 ./utilities/debug_console_lite/fsl_debug_console.o
+.rel.dyn        0x00003924        0x0
+ .rel.iplt      0x00003924        0x0 ./utilities/debug_console_lite/fsl_debug_console.o
 
 .ARM.extab
  *(SORT_BY_ALIGNMENT(.ARM.extab*) SORT_BY_ALIGNMENT(.gnu.linkonce.armextab.*))
 
-.ARM.exidx      0x00003904        0x0
-                0x00003904                        __exidx_start = .
+.ARM.exidx      0x00003924        0x0
+                0x00003924                        __exidx_start = .
  *(SORT_BY_ALIGNMENT(.ARM.exidx*) SORT_BY_ALIGNMENT(.gnu.linkonce.armexidx.*))
-                0x00003904                        __exidx_end = .
-                0x00003904                        _etext = .
+                0x00003924                        __exidx_end = .
+                0x00003924                        _etext = .
 
 .mtb_buffer_default
                 0x1fffe000       0x80
@@ -4705,7 +4705,7 @@ END GROUP
                 0x1fffe080                        . = ALIGN (0x4)
                 0x1fffe080                        _end_uninit_RESERVED = .
 
-.data           0x1fffe080       0x1c load address 0x00003904
+.data           0x1fffe080       0x1c load address 0x00003924
  FILL mask 0xff
                 0x1fffe080                        _data = .
                 [!provide]                        PROVIDE (__start_data_RAM = .)
@@ -4726,7 +4726,7 @@ END GROUP
                 [!provide]                        PROVIDE (__end_data_RAM = .)
                 [!provide]                        PROVIDE (__end_data_SRAM = .)
 
-.igot.plt       0x1fffe09c        0x0 load address 0x00003920
+.igot.plt       0x1fffe09c        0x0 load address 0x00003940
  .igot.plt      0x1fffe09c        0x0 ./utilities/debug_console_lite/fsl_debug_console.o
 
 .bss            0x1fffe09c       0xf4
@@ -4796,8 +4796,8 @@ END GROUP
                 0x20005800                        . = ALIGN (0x4)
                 0x20006000                        _vStackTop = (. + _StackSize)
                 0x00000000                        _image_start = LOADADDR (.text)
-                0x00003920                        _image_end = (LOADADDR (.data) + SIZEOF (.data))
-                0x00003920                        _image_size = (_image_end - _image_start)
+                0x00003940                        _image_end = (LOADADDR (.data) + SIZEOF (.data))
+                0x00003940                        _image_size = (_image_end - _image_start)
 OUTPUT(SD2_MCXC444_CLOCK.axf elf32-littlearm)
 LOAD linker stubs
 

@@ -145,7 +145,7 @@ int main(void) {
     		APP_ShowPowerMode(currentPowerState);
 
     		freq = CLOCK_GetFreq(kCLOCK_CoreSysClk);
-    		PRINTF("    Core Clock = %dMHz \r\r", freq/1000000);
+    		PRINTF("    Core Clock = %dMHz \n\r", freq/1000000);
     	}
 
     	if (key_getPressEv(BOARD_SW_ID_3))
@@ -158,7 +158,7 @@ int main(void) {
     		APP_ShowPowerMode(currentPowerState);
 
     		freq = CLOCK_GetFreq(kCLOCK_CoreSysClk);
-    		PRINTF("    Core Clock = %dMHz \r\r", freq/1000000);
+    		PRINTF("    Core Clock = %dMHz \n\r", freq/1000000);
 		}
     }
 
